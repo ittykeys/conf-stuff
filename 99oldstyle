@@ -1,0 +1,12 @@
+# Nuke apt 3 look from orbit
+Dpkg::Progress-Fancy "0";
+APT::Color "0";
+APT::Cmd::Show-Update-Stats "0";
+APT::Cmd::Show-Size-Changes "0";
+APT::Cmd::List-Cleanup "1";
+APT::Cmd::List-Header "false";
+APT::Progress::Fancy "0";
+APT::Cmd::Use-Pager "0";
+APT::Output-Version "0";
+APT::Cmd::List-Include-Summary "0";
+APT::Internal::OpProgress::EraseLines "0";
